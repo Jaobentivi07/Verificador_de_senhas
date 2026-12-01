@@ -15,18 +15,21 @@ function verificarSenha(){
 
 
     if(!tamanhoBom || (!temNumero && !temMaiuscula && !temSimbolo)){
-        resultado.innerHTML = "<h3> Senha Fraca </h3> <p>Tente melhorar.</p>"
+        resultado.innerHTML = `<h3> Senha Fraca </h3> <p>Tente melhorar.</p>
+         <img id="imagem" src="sabemuito.png" alt="Força da senha">`
     }
 
         if((temNumero || temMaiuscula || temSimbolo) && tamanhoBom){
         
             if (temNumero && temMaiuscula && temSimbolo){
 
-                resultado.innerHTML = "<h3> Senha Forte </h3> <p>Ótima senha.</p>"
+                resultado.innerHTML = `<h3> Senha Forte </h3> <p>Ótima senha.</p>
+                <img id="imagem2" src="reze.png" alt="Força da otima senha">`
             
             } else{
                 
-                resultado.innerHTML = "<h3> Senha Media </h3> <p>Pode melhorar.</p>"
+                resultado.innerHTML = `<h3> Senha Media </h3> <p>Pode melhorar.</p>
+                <img id="imagem3" src="aki.png" alt="Força da media senha">`
             }
 
     }
