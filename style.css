@@ -7,11 +7,21 @@ body{
    color: white;
 }
 
-img {
-  width: 50%;
+#resultado{
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid #444;
+    font-size: 18px;
+}
+
+img {  
+  width: 20%;
   text-align: center;
 }
 
+div{
+    text-align: center;
+}
 
 input {
     width: 80%;
